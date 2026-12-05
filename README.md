@@ -8,7 +8,7 @@
 
 ## 📫 Let’s Connect  
 - 📧 Email: **naim191073@gmail.com**  
-- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/jannatul-naim-apu-b6924225a/)
+- 💼 LinkedIn: (https://www.linkedin.com/in/jannatul-naim-apu-b6924225a/)
 
 ---
 
